@@ -48,7 +48,7 @@ XDR is a payment unit for storage and exchange of values within the platform. XD
 Initially there is 0 XDR, there is a limited quantity of XDR - 1 trillion. MILE is the main parameter in the emission algorithm of XDR. Exchange rate MILE/XDR is set once a day by node voting of blockchain network. Initially there is 1 billion MILE and new MILE won't be emitted.
 
 # How I can buy MILE? #
-MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/offers/USD/MILE/) or ask [Mile Unity Foundation](https://mile.global/#popup:myform)
+MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/offers/USD/MILE/) or ask [Mile Unity Foundation](https://mile.global/#resources)
 
 # What is the profit model of MILE #
 There are 2 ways to earn money in the MILE system: 1.Run a masternode, deposit 10-100K XDR and get 8-13% annual interest rate from the blockchain; 2. Run an emission center, deposit 10K MILE, get XDRs based on the MILE/XDR rate, receive more XDRs every time MILE/XDR rate is growing.
