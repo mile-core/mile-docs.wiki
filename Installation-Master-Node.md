@@ -85,7 +85,7 @@ To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet fi
 ### Then copy this file on node host
     $ scp ./node.wallet root@<your.node.address>:/etc/mile/wallets/
 
-The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers your wallet with [MILE Wallet](https://wallet.mile.global/).
+The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers with [MILE Wallet](https://wallet.mile.global/).
 
 ### Make emission
 Then you should make emission of XDR (lock MILE) with amount what you intend to lock on your node.
@@ -95,7 +95,7 @@ Then you should make emission of XDR (lock MILE) with amount what you intend to 
 ### Check the wallet state
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state -p '{"public-key": "the public key of your node wallet"}' 
 
-Also you can check the wallet state on [MILE Wallet](https://wallet.mile.global/) or [Mile Explorer](https://explorer.mile.global/). Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
+Also you can check the wallet state on [MILE Wallet](https://wallet.mile.global/) or [Mile Explorer](https://explorer.mile.global/). Transaction can be rejected by blockchain. The current version of the cli wallet does not support transaction completions, so if state of your node wallet is not changed during next 3 blocks you should repeat this operation. 
 
 ### Register Master Node Completion 
     $ ./mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m register-node -p '{"private-key": "the private key of your node wallet", "amount": 10000, "address":"your.node.ip.address"}'
