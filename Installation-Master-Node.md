@@ -61,11 +61,13 @@ Then copy this file on node host.
 
 The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers your wallet with (MILE Wallet)[https://wallet.mile.global/].
 
+### Make emission
 Then you should make emission of XDR (lock MILE) with amount what you intend to lock on your node.
+
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m send-emission -p '{"private-key": "the private key of your node wallet", "asset-code":10000}'
 
-Check the wallet state:
+### Check the wallet state:
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state --params '{"public-key": "...bHqSm8WTuY3gB9UXD..."}' 
-Also you can check the state on (MILE Wallet)[https://wallet.mile.global/] or (Mile Explorer)[https://explorer.mile.global/]. Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
+Also you can check the state on MILE Wallet](https://wallet.mile.global/) or [Mile Explorer](https://explorer.mile.global/). Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
 
 
