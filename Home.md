@@ -57,7 +57,7 @@ XDR is a payment unit for storage and exchange of values within the platform. XD
 Initially there is 0 XDR, there is a limited quantity of XDR - 1 trillion. MILE is the main parameter in the emission algorithm of XDR. Exchange rate MILE/XDR is set once a day by node voting of blockchain network. Initially there is 1 billion MILE and new MILE won't be emitted.
 
 # How I can buy MILE? #
-MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/)
+MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/offers/USD/MILE/)
 
 # What is the profit model of MILE #
 There are 2 ways to earn money in the MILE system: 1.Run a masternode, deposit 10-100K XDR and get 8-13% annual interest rate from the blockchain; 2. Run an emission center, deposit 10K MILE, get XDRs based on the MILE/XDR rate, receive more XDRs every time MILE/XDR rate is growing.
@@ -77,7 +77,7 @@ In your wallet you click "Deposit MILE to the emission center". Blockchain block
 There are no limits. You can lock MILEs as long as you would like to be an emission center. In order to use your MILE after unlocking, you need to redeem your MILEs from the system.
 
 # What is the consensus algorithm used in MILE? #
-It is stake distributed Byzantine Fault Tolerant consensus algorithm is used in MILE. sdBFT allows to keep the network alive even at 10% of working nodes. sdBFT means that only 1 master-node signs the block and all other nodes check if the block is signing correctly. Read more: [Techpapaer](https://cdn.mile.global/en/mile.techpaper.en.v1.pdf)
+It is stake distributed Byzantine Fault Tolerant consensus algorithm is used in MILE. sdBFT allows to keep the network alive even at 10% of working nodes. sdBFT means that only 1 master-node signs the block and all other nodes check if the block is signing correctly. Read more: [Techpapaer](https://cdn.mile.global/en/mile.partnerships.en.v6.pdf)
 
 # What is the aim of MILE Unity Foundation? #
 Mile Unity Foundation is a non-profit organization, dedicated to educate people about new financial technologies and help them to apply it in real economy. The core goal  is to launch an Embassy in most active countries. Each Embassy is a boiling point of the blockchain community. Hackathons, seminars, donation-based co-working space for the interesting projects, roundtables for collaboration between government, business and tech guys will fill the spaces.
