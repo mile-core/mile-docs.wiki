@@ -52,7 +52,7 @@ Methods:
 	vote-for-rate -p '{"private-key": "...bHqSm8WTuY3gB9UXD....", "amount": 1.21}'
 ```
 
-## Register Master Node
+# Register Master Node
 To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
     $ mile_cli_wallet -o -w random > ./node.wallet
 
@@ -66,8 +66,20 @@ Then you should make emission of XDR (lock MILE) with amount what you intend to 
 
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m send-emission -p '{"private-key": "the private key of your node wallet", "asset-code":10000}'
 
-### Check the wallet state:
-    $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state --params '{"public-key": "...bHqSm8WTuY3gB9UXD..."}' 
-Also you can check the state on MILE Wallet](https://wallet.mile.global/) or [Mile Explorer](https://explorer.mile.global/). Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
+### Check the wallet state
+    $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state -p '{"public-key": "the public key of your node wallet"}' 
 
+Also you can check the wallet state on [MILE Wallet](https://wallet.mile.global/) or [Mile Explorer](https://explorer.mile.global/). Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
+
+### Register Master Node Completion 
+    $ ./mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m register-node -p '{"private-key": "the private key of your node wallet", "amount": 10000, "address":"your.node.ip.address"}'
+ 
+Then you should check your node wallet state to make sure your node stay a Master Node of MILE blockchain.
+
+###  Checking Node state
+    $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state -p '{"public-key": "the public key of your node wallet"}' 
+
+Response contents can be like the follow:
+
+`{"address":"your.node.ip.address","balance":[{"amount":"....","code":"0"},{"amount":".....","code":"1"}],"exist":"1","preferred-transaction-id":"981444529","tags":["Node"]}`, where **tags** must contain "Node" world. 
 
