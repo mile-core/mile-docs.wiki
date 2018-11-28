@@ -12,11 +12,11 @@ MILE is a unique combination of the following features:
 * Stable price (SDR by IMF), 
 * Decentralization (uncensored, cross-border).
 
-# What is the connection between MILE and XDR?#
+# What is the connection between MILE and XDR? #
 XDR is a payment unit (coin), it is a stablecoin.
 MILE is an index coin, displaying the demand on XDR. Initial price is 1 MILE = 1 XDR. MILE price will grow due to the growing XDR’s demand.
 
-# How MILE and XDR are backed?#
+# How MILE and XDR are backed? #
 XDR is backed by the collateralized MILE coins, locked in the blockchain for emission centres. And it's backed by the XDRs, locked in the masternodes. The most important that XDR is used for the transactions in the real economy and backed by the market demand.
 
 # Why XDR price is stable? #
@@ -48,7 +48,7 @@ XDR is a payment unit for storage and exchange of values within the platform. XD
 Initially there is 0 XDR, there is a limited quantity of XDR - 1 trillion. MILE is the main parameter in the emission algorithm of XDR. Exchange rate MILE/XDR is set once a day by node voting of blockchain network. Initially there is 1 billion MILE and new MILE won't be emitted.
 
 # How I can buy MILE? #
-MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/offers/USD/MILE/)
+MILE can be purchased off-line and at OTC platforms, like [mrkt.cash](https://mrkt.cash/offers/USD/MILE/) or ask [Mile Unity Foundation](https://mile.global/#popup:myform)
 
 # What is the profit model of MILE #
 There are 2 ways to earn money in the MILE system: 1.Run a masternode, deposit 10-100K XDR and get 8-13% annual interest rate from the blockchain; 2. Run an emission center, deposit 10K MILE, get XDRs based on the MILE/XDR rate, receive more XDRs every time MILE/XDR rate is growing.
