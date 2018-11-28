@@ -21,6 +21,23 @@
 ## Update from RPM
     $ rpm -Uvh mile-0.4x-46.x86_64.rpm
 
+## Install from public YUM repo on Centos7
+
+### Add yum repo
+    $ touch /etc/yum.repos.d/fury.repo
+    $ vi /etc/yum.repos.d/fury.repo 
+
+### Copy and paste to fury.repo file
+    [fury]
+    name=Gemfury Private Repo
+    baseurl=https://1msGLroi1G7veHqDMMUk@yum.fury.io/mileunity/ 
+    enabled=1 
+    gpgcheck=0
+
+### Run yum install
+    $ yum install mile
+
+
 ## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state
 ```bash
 $ ./mile_cli_wallet --help
