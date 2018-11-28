@@ -79,7 +79,7 @@ Methods:
 # Register Master Node
 To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
 
-### Create wallet file contains private and public key
+### Create wallet file contains private and public keys
     $ mile_cli_wallet -o -w random > ./<name-of-your-wallet>.wallet
 
 ### Then copy this file on node host
