@@ -78,9 +78,11 @@ Methods:
 
 # Register Master Node
 To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
-    $ mile_cli_wallet -o -w random > ./node.wallet
 
-Then copy this file on node host.
+### Create wallet file contains private and public key
+    $ mile_cli_wallet -o -w random > ./<name-of-your-wallet>.wallet
+
+### Then copy this file on node host
     $ scp ./node.wallet root@<your.node.address>:/etc/mile/wallets/
 
 The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers your wallet with (MILE Wallet)[https://wallet.mile.global/].
