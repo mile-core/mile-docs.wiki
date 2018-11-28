@@ -1,1 +1,71 @@
-# Installation Master Node #
+## OS Supported
+  * Linux Centos 7.x
+
+## Minimum System requirements 
+  * 2 GB RAM
+  * 1 CPU core
+  * 60GB HDD
+
+## Recommended System requirements 
+  * 8 GB RAM
+  * 8 CPU cores
+  * 512GB SDD 
+
+## Installation from RPM
+    $ rpm -ivh mile-0.4x-46.x86_64.rpm # install binaries 
+    $ rpm -qi mile # check installations
+
+## Uninstall mile package 
+    $ rpm -e mile
+
+## Update from RPM
+    $ rpm -Uvh mile-0.4x-46.x86_64.rpm
+
+## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state
+```bash
+$ ./mile_cli_wallet --help
+Allowed options:
+  --help                                produce help message
+  --debug                               print debug messages
+  -w [ --wallet ] arg                   create wallet from random (-w "random")
+                                        or secret phrase
+  -u [ --url ] arg (=http://lotus000.testnet.mile.global/v1/api)
+                                        RPC url
+  -m [ --method ] arg                   blockchain command
+  -p [ --params ] arg (={})             blockchain params
+  -r [ --reconnections ] arg (=3)       try to connect again reconnection times
+                                        if any connection error occurred
+
+Methods: 
+	get-blockchain-info 
+	get-blockchain-state 
+	get-network-state 
+	get-nodes 
+	get-current-block-id 
+	get-block --params '{"id":1}'
+	get-wallet-state --params '{"public-key": "...bHqSm8WTuY3gB9UXD..."}' 
+	get-wallet-transactions --params '{"public-key": "...bHqSm8WTuY3gB9UXD..."}' 
+	send-transfer --params '{"private-key": "...bHqSm8WTuY3gB9UXD...", "to":"...pXg1MF4qxZTEsL..", "amount": "100", "asset-code":0, "description":"send my money back!"}' 
+	send-emission --params '{"private-key": "...bHqSm8WTuY3gB9UXD...", "asset-code":0}'
+	register-node --params '{"private-key": "...bHqSm8WTuY3gB9UXD....", "amount": 10000.00, "address": "xxx.yyy.zzz.www"}'
+	unregister-node --params '{"private-key": "...bHqSm8WTuY3gB9UXD...."}'
+	vote-for-rate -p '{"private-key": "...bHqSm8WTuY3gB9UXD....", "amount": 1.21}'
+```
+
+## Register Master Node
+To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
+    $ mile_cli_wallet -o -w random > ./node.wallet
+
+Then copy this file on node host.
+    $ scp ./node.wallet root@<your.node.address>:/etc/mile/wallets/
+
+The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers your wallet with (MILE Wallet)[https://wallet.mile.global/].
+
+Then you should make emission of XDR (lock MILE) with amount what you intend to lock on your node.
+    $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m send-emission -p '{"private-key": "the private key of your node wallet", "asset-code":10000}'
+
+Check the wallet state:
+    $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state --params '{"public-key": "...bHqSm8WTuY3gB9UXD..."}' 
+Also you can check the state on (MILE Wallet)[https://wallet.mile.global/] or (Mile Explorer)[https://explorer.mile.global/]. Transaction can be rejected by blockchain. The current version of cli wallet does not support transaction completions, so if state of wallet is not changed during next 3 blocks you should repeat operation. 
+
+
