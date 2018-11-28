@@ -11,6 +11,13 @@
   * 8 CPU cores
   * 512GB SDD 
 
+## Download rpm file
+    $ wget https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm
+
+## Download testnet genesis block
+    $ wget https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt
+**Note:** Mainnet Genesis block is included in rpm package
+
 ## Installation from RPM
     $ rpm -ivh mile-0.4x-46.x86_64.rpm # install binaries 
     $ rpm -qi mile # check installations
