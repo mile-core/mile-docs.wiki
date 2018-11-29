@@ -1,12 +1,18 @@
+<!--ts-->
+   * [OS Supported](#os-supported)
+   * [System Requirements](#os-supported)
+<!--te-->
+
 ## OS Supported
   * Linux Centos 7.x
 
-## Minimum System Requirements 
+## System Requirements 
+### Minimum 
   * 2 GB RAM
   * 1 CPU core
   * 60GB HDD
 
-## Recommended System Requirements 
+### Recommended
   * 8 GB RAM
   * 8 CPU cores
   * 512GB SDD 
