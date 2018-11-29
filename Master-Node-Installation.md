@@ -6,6 +6,7 @@
    * [Configure YUM](#configure-yum)
    * [Downloads only](#downloads-only)
    * [Join Mile Testnet](#join-mile-testnet)
+   * [Manage Node by Mile Shell](#manage-node-by-mile-shell)
    * [Download and compile cli wallet](#download-and-compile-cli-wallet-to-manage-your-wallet-and-node-wallet-state-supported-also-ubuntu-and-osx)
 <!--te-->
 
@@ -62,19 +63,87 @@
 
 ## Downloads only
 ### Node rpm file
-    $ wget https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true
+    $ wget -O mile-0.4x-46.x86_64.rpm https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true
 
 ### Shell rpm file
-    $ wget https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
+    $ wget -O mileshell-0.4x-1.x86_64.rpm https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
 
 ## Join Mile Testnet 
 ### Download testnet genesis block
-    $ wget https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=trueto 
+    $ wget -O genesis_block_testnet.txt https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=trueto 
 
 ### Replace genesis block
     $ cp ./genesis_block_testnet.txt  /etc/mile/genesis_block.txt
  
 **Note:** Mainnet Genesis block is already included in rpm package above
+
+## Launching your own Mile Node
+### Start Node 
+    $ systemctl start mile.service
+
+### Check Status 
+    $ systemctl status mile.service
+
+### Stop 
+    $ systemctl stop mile.service
+
+
+## Manage Node by Mile Shell 
+### Start shell
+    $ shell.chaos your.node.address 
+
+### Shell commands
+```bash
+Blockchain info
+Project name              : "Mile"
+Version                   : "1"
+Base assets               : "10000.00000"
+Supported transaction     : "RegisterNodeTransactionWithAmount, UnregisterNodeTransaction, TransferAssetsTransaction, CreateTokenRateVoting, PostTokenRate, GetTokenRate, EmissionTransaction, UpdateEmission"
+Supported assets          : "xdr tokens, mile tokens"
+
+[chaos@mile]> 
+[chaos@mile]> help
+| N: | Section name:        | Content:                         |
+|----+----------------------+----------------------------------|
+|  0 | settings             | Settings for shell               |
+|  1 | node wallet          | Settings for node wallet         |
+|  2 | local wallet         | Settings for local wallet        |
+|  3 | blockchain           | Blockchain operations            |
+|  4 | transaction          | Binary transaction               |
+|----+----------------------+----------------------------------|
+
+Type 'help <N>' or 'help <Section name>' to see commands
+OK
+[chaos@mile]> 
+```
+### Create Node Wallet
+    [chaos@mile]> create node wallet <name-of-your-node-wallet>
+
+### Add your existing wallet to local wallet db
+    [chaos@mile]> create local wallet from keys <name-of-your-existing-wallet> public key <public_key> private key <private_key>
+
+### Transfer XDR or MILE from your existing wallet to Node wallet
+    [chaos@mile]> transfer asset transaction mile from local <name-of-your-existing-wallet> to <node_wallet_public_address> amount 10000.00000
+    
+### Make Emission if you have no XDR but you have MILE
+    [chaos@mile]> emission transaction xdr node <name-of-your-node-wallet> 
+
+### Register Master Node
+    [chaos@mile]> register node with amount transaction node wallet <name-of-your-node-wallet> address <your.node.ip.address> amount 10000.00
+
+### Check Node Wallet state
+    [chaos@mile]> get node wallet state <name-of-your-node-wallet>
+    Wallet                  : "master-node000"
+    xdr                     : "<your node XDR balance>"
+    mile                    : "<your node MILE balance>"
+    Tags                    : "Node"
+    Node address            : "<your.node.ip.address>"
+    Last transaction id     : "xxxxx"
+    Is transactions exist   : "yes"
+    Freeze mile             : "0"
+    OK
+where Tags must be "Node"
+
 
 ## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state supported also Ubuntu and OSX
 ```bash
@@ -108,7 +177,7 @@ Methods:
 ```
 
 # Register Master Node
-To start XDR minting on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
+To start XDR minting on your wallet you must create <name-of-your-node-wallet>.wallet file with private and public key. 
 
 ### Create wallet file contains private and public keys
     $ mile_cli_wallet -o -w random > ./<name-of-your-wallet>.wallet
