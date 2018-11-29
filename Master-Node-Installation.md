@@ -70,7 +70,7 @@
 
 ## Join Mile Testnet 
 ### Download testnet genesis block
-    $ wget -O genesis_block_testnet.txt https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=trueto 
+    $ wget -O genesis_block_testnet.txt https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=true 
 
 ### Replace genesis block
     $ cp ./genesis_block_testnet.txt  /etc/mile/genesis_block.txt
