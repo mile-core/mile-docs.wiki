@@ -1,6 +1,7 @@
 <!--ts-->
    * [OS Supported](#os-supported)
-   * [System Requirements](#os-supported)
+   * [System Requirements](#system-requirements)
+   * [Downloads](#os-supported)
 <!--te-->
 
 ## OS Supported
@@ -17,22 +18,26 @@
   * 8 CPU cores
   * 512GB SDD 
 
-## Download rpm file
-    $ wget https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm
+## RPM Installation 
 
-## Download testnet genesis block
-    $ wget https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt
-**Note:** Mainnet Genesis block is already included in rpm package above
-
-## Installation from RPM
-    $ rpm -ivh mile-0.4x-46.x86_64.rpm # install binaries 
+### Install Node from RPM
+    $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true # install binaries 
     $ rpm -qi mile # check installations
 
-## Uninstall mile package 
+### Install Mile Shell from RPM
+    $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
+    $ rpm -qi mileshell 
+
+## Uninstall
+### Uninstall Mile Node package 
     $ rpm -e mile
 
-## Update from RPM
-    $ rpm -Uvh mile-0.4x-46.x86_64.rpm
+### Uninstall Mile Shell package 
+    $ rpm -e mileshell
+
+### Update Mile Node and Shell from RPM
+    $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true
+    $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
 
 ## Install from public YUM repo on Centos7
 
@@ -49,9 +54,25 @@
 
 ### Run yum install
     $ yum install mile
+    $ yum install mileshell
 
+## Downloads only
+### Node rpm file
+    $ wget https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true
 
-## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state
+### Shell rpm file
+    $ wget https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
+
+## Join Mile Testnet 
+### Download testnet genesis block
+    $ wget https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=trueto 
+
+### Replace genesis block
+    $ cp ./genesis_block_testnet.txt  /etc/mile/genesis_block.txt
+ 
+**Note:** Mainnet Genesis block is already included in rpm package above
+
+## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state supported also Ubuntu and OSX
 ```bash
 $ ./mile_cli_wallet --help
 Allowed options:
