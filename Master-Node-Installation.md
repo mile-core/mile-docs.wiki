@@ -39,7 +39,7 @@
     $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true
     $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
 
-## Install from public YUM repo on Centos7
+## Configure YUM 
 
 ### Add yum repo
     $ vi /etc/yum.repos.d/mile.repo 
