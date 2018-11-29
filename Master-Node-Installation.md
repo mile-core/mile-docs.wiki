@@ -42,15 +42,14 @@
 ## Install from public YUM repo on Centos7
 
 ### Add yum repo
-    $ touch /etc/yum.repos.d/fury.repo
-    $ vi /etc/yum.repos.d/fury.repo 
+    $ vi /etc/yum.repos.d/mile.repo 
 
-### Copy and paste to fury.repo file
-    [fury]
-    name=Gemfury Private Repo
-    baseurl=https://1msGLroi1G7veHqDMMUk@yum.fury.io/mileunity/ 
+### Copy and paste to mile.repo file
+    [mile]
+    name=Mile Unity Foundation
+    gpgcheck = 0
     enabled=1 
-    gpgcheck=0
+    baseurl=https://repo.mile.global/mainnet/
 
 ### Run yum install
     $ yum install mile
