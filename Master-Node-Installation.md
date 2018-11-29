@@ -2,6 +2,11 @@
    * [OS Supported](#os-supported)
    * [System Requirements](#system-requirements)
    * [Installation from rpm files](#installation-from-rpm-files)
+   * [Uninstall rpm](#uninstall-rpm)
+   * [Configure YUM](#configure-yum)
+   * [Downloads only](#downloads-only)
+   * [Join Mile Testnet](#join-mile-testnet)
+   * [Download and compile cli wallet](#download-and-compile-cli-wallet-to-manage-your-wallet-and-node-wallet-state-supported-also-ubuntu-and-osx)
 <!--te-->
 
 ## OS Supported
@@ -28,7 +33,7 @@
     $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
     $ rpm -qi mileshell 
 
-## Uninstall RPM
+## Uninstall rpm
 ### Uninstall Mile Node 
     $ rpm -e mile
 
