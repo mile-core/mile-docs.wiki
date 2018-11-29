@@ -79,18 +79,21 @@
 
 ## Launching your own Mile Node
 ### Start Node 
-    $ systemctl start mile.service
+    $ systemctl start mile
 
 ### Check Status 
-    $ systemctl status mile.service
+    $ systemctl status mile
 
 ### Stop 
-    $ systemctl stop mile.service
+    $ systemctl stop mile
 
 
 ## Manage Node by Mile Shell 
-### Start shell
-    $ shell.chaos your.node.address 
+### Start shell on Node host 
+    $ shell.chaos 
+
+### Start shell on remote mode
+    $ shell.chaos -i your.node.address 
 
 ### Shell commands
 ```bash
@@ -116,20 +119,35 @@ Type 'help <N>' or 'help <Section name>' to see commands
 OK
 [chaos@mile]> 
 ```
-### Create Node Wallet
-    [chaos@mile]> create node wallet <name-of-your-node-wallet>
+
+### Exit from Mile Shell 
+    [chaos@mile]> exit
+
+### Create Wallet Ciphered Container
+    [chaos@mile]> create local wallet <name-of-your-node-wallet> password <strong-password-phrase>
+
+### Copy Ciphered Container file to Node host
+    $ scp ./wallets/<name-of-your-node-wallet>.* root@<your.node.ip.address>:/etc/mile/wallets/
+    $ ssh root@<your.node.ip.address>
+    # vi /etc/mile/mile.xml 
+
+Replace **mileglobal** `<NodeWalletPassword>mileglobal</NodeWalletPassword>` on your `<strong-password-phrase>`
+
 
 ### Add your existing wallet to local wallet db
-    [chaos@mile]> create local wallet from keys <name-of-your-existing-wallet> public key <public_key> private key <private_key>
+    [chaos@mile]> create local wallet from keys <name-of-your-existing-wallet> public key <public_key> private key <private_key> [password <strong-password-phrase>]
 
 ### Transfer XDR or MILE from your existing wallet to Node wallet
-    [chaos@mile]> transfer asset transaction mile from local <name-of-your-existing-wallet> to <node_wallet_public_address> amount 10000.00000
+    [chaos@mile]> transfer asset transaction mile from local <name-of-your-existing-wallet> to <node_wallet_public_address> amount 10000.00000  [password <strong-password-phrase>]
+
     
 ### Make Emission if you have no XDR but you have MILE
-    [chaos@mile]> emission transaction xdr node <name-of-your-node-wallet> 
+    [chaos@mile]> emission transaction xdr node <name-of-your-node-wallet> password <strong-password-phrase>
 
 ### Register Master Node
-    [chaos@mile]> register node with amount transaction node wallet <name-of-your-node-wallet> address <your.node.ip.address> amount 10000.00
+    [chaos@mile]> register node with amount transaction local wallet <name-of-your-node-wallet> address <your.node.ip.address> amount 10000.00 password <strong-password-phrase>
+
+Where amount must be greater or equal then 10000XDR and less or equal 100000XDR.
 
 ### Check Node Wallet state
     [chaos@mile]> get node wallet state <name-of-your-node-wallet>
@@ -142,7 +160,9 @@ OK
     Is transactions exist   : "yes"
     Freeze mile             : "0"
     OK
-where Tags must be "Node"
+where Tags must be "Node".
+
+Now deposit on the wallet locked in XDR and the node has become a Master Node.
 
 
 ## Download and compile [cli wallet](https://github.com/mile-core/mile-csa-jsonrpc-client) to manage your wallet and node wallet state supported also Ubuntu and OSX
