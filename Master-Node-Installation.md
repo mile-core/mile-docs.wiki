@@ -1,12 +1,12 @@
 ## OS Supported
   * Linux Centos 7.x
 
-## Minimum System requirements 
+## Minimum System Requirements 
   * 2 GB RAM
   * 1 CPU core
   * 60GB HDD
 
-## Recommended System requirements 
+## Recommended System Requirements 
   * 8 GB RAM
   * 8 CPU cores
   * 512GB SDD 
@@ -16,7 +16,7 @@
 
 ## Download testnet genesis block
     $ wget https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt
-**Note:** Mainnet Genesis block is included in rpm package
+**Note:** Mainnet Genesis block is already included in rpm package above
 
 ## Installation from RPM
     $ rpm -ivh mile-0.4x-46.x86_64.rpm # install binaries 
@@ -77,7 +77,7 @@ Methods:
 ```
 
 # Register Master Node
-To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
+To start XDR minting on your wallet you must create <name-of-your-wallet>.wallet file with private and public key. 
 
 ### Create wallet file contains private and public keys
     $ mile_cli_wallet -o -w random > ./<name-of-your-wallet>.wallet
@@ -85,11 +85,10 @@ To start mint XDR on your wallet you must create <name-of-your-wallet>.wallet fi
 ### Then copy this file on node host
     $ scp ./node.wallet root@<your.node.address>:/etc/mile/wallets/
 
-The minimum deposit amount on *the wallet* should be at least 10.000XDR. You may [buy MILE on market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile).  Also you can manage transfers with [MILE Wallet](https://wallet.mile.global/).
+The minimum deposit amount on *the wallet* should be at least 10.000 XDR. 
 
-### Make emission
-Then you should make emission of XDR (lock MILE) with amount what you intend to lock on your node.
-
+### Make an emission center
+To issue the XDRs you have to have some MILE coins. You can [buy MILE at the open market](https://github.com/mile-core/mile-docs/wiki/faq#how-i-can-buy-mile). Also you can manage transfers with [MILE Wallet](https://wallet.mile.global/). Then you should make emission of XDR (lock MILE) with amount what you intend to lock on your node.
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m send-emission -p '{"private-key": "the private key of your node wallet", "asset-code":10000}'
 
 ### Check the wallet state
@@ -100,12 +99,13 @@ Also you can check the wallet state on [MILE Wallet](https://wallet.mile.global/
 ### Register Master Node Completion 
     $ ./mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m register-node -p '{"private-key": "the private key of your node wallet", "amount": 10000, "address":"your.node.ip.address"}'
  
-Then you should check your node wallet state to make sure your node stay a Master Node of MILE blockchain.
+Then you should check your node wallet state to make sure your node is still a Master Node of MILE blockchain.
 
 ###  Checking Node state
     $ mile_cli_wallet -u https://lotus000.i.mile.global/v1/api -m get-wallet-state -p '{"public-key": "the public key of your node wallet"}' 
 
-Response contents can be like the follow:
+Response looks like this:
 
 `{"address":"your.node.ip.address","balance":[{"amount":"....","code":"0"},{"amount":".....","code":"1"}],"exist":"1","preferred-transaction-id":"981444529","tags":["Node"]}`, where **tags** must contain "Node" world. 
 
+Safe trip!
