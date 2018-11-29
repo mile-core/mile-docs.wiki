@@ -149,8 +149,8 @@ Replace **mileglobal** `<NodeWalletPassword>mileglobal</NodeWalletPassword>` on 
 
 Where amount must be greater or equal then 10000XDR and less or equal 100000XDR.
 
-### Check Node Wallet state
-    [chaos@mile]> get node wallet state <name-of-your-node-wallet>
+### Check Wallet state
+    [chaos@mile]> get local wallet state <name-of-your-node-wallet>
     Wallet                  : "master-node000"
     xdr                     : "<your node XDR balance>"
     mile                    : "<your node MILE balance>"
