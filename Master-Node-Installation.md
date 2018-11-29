@@ -18,7 +18,7 @@
   * 8 CPU cores
   * 512GB SDD 
 
-## RPM Installation 
+## Installation from rpm files
 
 ### Install Node from RPM
     $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true # install binaries 
