@@ -1,7 +1,7 @@
 <!--ts-->
    * [OS Supported](#os-supported)
    * [System Requirements](#system-requirements)
-   * [Downloads](#os-supported)
+   * [Installation from rpm files](#installation-from-rpm-files)
 <!--te-->
 
 ## OS Supported
@@ -20,19 +20,19 @@
 
 ## Installation from rpm files
 
-### Install Node from RPM
+### Install Node 
     $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-46.x86_64.rpm?raw=true # install binaries 
     $ rpm -qi mile # check installations
 
-### Install Mile Shell from RPM
+### Install Mile Shell 
     $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-1.x86_64.rpm?raw=true
     $ rpm -qi mileshell 
 
-## Uninstall
-### Uninstall Mile Node package 
+## Uninstall RPM
+### Uninstall Mile Node 
     $ rpm -e mile
 
-### Uninstall Mile Shell package 
+### Uninstall Mile Shell 
     $ rpm -e mileshell
 
 ### Update Mile Node and Shell from RPM
