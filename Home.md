@@ -9,7 +9,6 @@ Mile: Free, Fast, Secure and Stable
    * * [Node registration](https://github.com/mile-core/mile-docs/wiki/Node-registration)
    * * [Mile Shell commands](https://github.com/mile-core/mile-docs/wiki/Mile-Shell-commands)
    * * [Mile node FAQ](https://github.com/mile-core/mile-docs/wiki/Mile-node-FAQ)
-   * [Master Node Installation](https://github.com/mile-core/mile-docs/wiki/Master-Node-Installation)
    * [Cli wallet sources](https://github.com/mile-core/mile-csa-jsonrpc-client)
    * [More sources](https://github.com/mile-core)
    * [FAQ](https://github.com/mile-core/mile-docs/wiki/faq)
