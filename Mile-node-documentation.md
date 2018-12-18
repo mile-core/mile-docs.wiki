@@ -77,21 +77,3 @@ The minting premium is delivered once in 1-2 days to node-associated wallet.
 |Post token rate|0|
 
 \* The difference between current MILE/XDR rate and the rate as of the initial emission or previous emission update. **Note**: 0,2% of the change of rate will be charged even if MILE/XDR dropped. 
-
-
-
-## Join Mile Testnet
-
-Download testnet genesis block:
-
-```
-$ wget -O genesis_block_testnet.txt https://github.com/mile-core/mile-files/blob/master/genesis_block_testnet.txt?raw=true 
-```
-
-Replace existing mainnet genesis block:
-
-```
-$ cp -f ./genesis_block_testnet.txt  /etc/mile/genesis_block.txt 
-```
-
-You can use Mile Shell to manage your test node. [Testnet Wallet]( https://wallet.testnet.mile.global) for managing your wallet as well as [Testnet Explorer](https://explorer.testnet.mile.global) for blockchain monitoring are also avaliable in testnet.
