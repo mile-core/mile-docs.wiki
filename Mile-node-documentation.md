@@ -2,7 +2,7 @@
 * [Node Setup](#node-setup)
 * [Minting Premium](#minting-premium)
 * [Transaction Fees](#transaction-fees)
-* [Join Mile Testnet](#join-mile-testnet)
+* [Join Mile Testnet](join-mile-testnet)
 * [Mile Shell Commands](mile-shell-commands)
 * [Mile Node FAQ](mile-node-faq)
 
