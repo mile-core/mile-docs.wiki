@@ -367,30 +367,6 @@ Where:<br>
 
 Shows full info about the block.
 
-### Sync blockchain
-
-*TODO: complete this section*
-
-```
-[chaos@mile]> sync blockchain [regular|fast]
-```
-Where:<br>
-`regular` – **??????**<br>
-`fast` – **??????**<br>
-
-**??????**
- 
-### Sync blockchain manually
-
-*TODO: complete this section*
-
-```
-[chaos@mile]> sync blockchain manual <node_list>
-```
-Where:<br>
-`<node-list>` – **??????**<br>
-
-**??????**
 
 ## Blockchain Transactions
 
