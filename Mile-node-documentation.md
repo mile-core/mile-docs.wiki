@@ -51,7 +51,7 @@ To set up [passive node](#passive-node) you need only steps 1—2.
 
 You can install Mile Node and Mile Shell using package managers like [RPM](installation-with-rpm) or [YUM](installation-with-yum).
 
-Main-net Genesis Block is included in the package.
+Mainnet Genesis Block is included in the package.
 
 
 ## Minting Premium
