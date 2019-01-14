@@ -31,7 +31,7 @@ By default the connection will be established through raw protocol (JSON-RPC ove
 Open mile.conf file and modify options:
 
 ```
-$ vim /etc/mile/mile.conf
+$ vi /etc/mile/mile.conf
 ```
 
 ```
