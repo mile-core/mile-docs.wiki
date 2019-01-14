@@ -68,7 +68,7 @@ The minting premium is delivered once in 1-2 days to node-associated wallet.
 |Transaction|Fee|
 |:-------:| :----------:|
 |XDR transfer|0|
-|MILE transfer|0,01% in MILE<br> of the amount transfered|
+|MILE transfer|0,01 MILE|
 |Register node|0|
 |Unregister Node|10 XDR|
 |Emission of XDR (with MILE)|0|
