@@ -55,7 +55,7 @@ Or you can ask [Mile Unity Foundation](https://mile.global/#resources) to help y
 # What is the profit model of MILE #
 There are 2 ways to earn money in the MILE system: 
 1.Run a masternode, deposit 10-100K XDR and get 8-13% annual interest rate from the blockchain; 
-2. Run an emission center, deposit any amount of MILE, get XDRs based on the MILE/XDR rate, receive more XDRs every time MILE/XDR rate is growing.
+2. Run an emission center, deposit MILE, get XDRs based on the MILE/XDR rate, receive more XDRs every time MILE/XDR rate is growing.
 
 # How I can become a master node? #
 You need to lock 10 000-100 000 XDR in a blockchain, install a node software at your server; your node will receive a block to sign approximately once in a few days, if you sign all the blocks you receive, you will get an award from the blockchain which is 8-13% annually. Please check the [master node installation guide](https://github.com/mile-core/mile-docs/wiki/Master-Node-Installation).
